@@ -1,0 +1,15 @@
+
+import mongoose from 'mongoose';
+
+const userSchema = new mongoose.Schema({
+  name: { type: String, required: true },
+  phone: { type: String, required: true, unique: true },
+  password: { type: String, required: true },
+  memorizedAyahs: [{
+    surahNum: Number,
+    ayahNum: Number,
+    date: { type: Date, default: Date.now }
+  }]
+}, { timestamps: true });
+
+export const User = mongoose.model('User', userSchema);

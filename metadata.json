@@ -1,0 +1,7 @@
+{
+  "name": "Hafiz AI",
+  "description": "Professional AI Quran Tutor with Real-Teacher integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
